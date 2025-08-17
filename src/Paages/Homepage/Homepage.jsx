@@ -1,0 +1,67 @@
+import React from 'react'
+import pexels from '../../assets/pexels.jpg'
+import './Homepage.css'
+import { Link } from 'react-router-dom'
+
+
+function Homepage() {
+  return (
+<div className='all'>
+    <div className='main-container'>
+        <div className='red'>
+            <div className='subdiv1-container'>
+                <div>
+                    <h1>FIND CLOTHES <br className='br' /> THAT MATCHES <br className='br' />YOUR STYLES</h1>
+
+                    <h4> Browse through our diverse range of meticulously crefted garments, designed <br /> to bring out your individuality and cater to your sense of style.</h4>
+                </div>
+
+                <div>
+                    <button><Link to={'/'}>Shop Now</Link></button>
+                </div>
+
+                <div className='stat'>
+                    <div >
+                        <span>200+ <br /> <div className='div'>International Branch</div></span>
+                    </div>
+                    <div className='vertical_line'></div>
+                    <div>
+                        <span>2,000+ <br /> <div className='div'>High-Quality Products</div></span>
+                    </div>
+                     <div  className='vertical_line'></div>
+                    <div>
+                        <span>30,000+ <br /> <div className='div'>Happy Customers</div></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div className='yello'> 
+             <img src={pexels} alt="" />
+        </div>
+
+        <div>
+            
+        </div>
+    </div>
+
+
+         <div className='brand'>
+            <div className='brand1' style={{fontFamily:''}}>VERSACE</div>
+            <div className='brand1'>ZARA</div>
+            <div className='brand1'>GUCCI</div>
+            <div className='brand1'>PRADA</div>
+            <div className='brand1'>Calvin klein</div>
+        </div>
+
+        <div className='new-arival'>
+            NEW ARRIVALS
+        </div>
+
+
+</div>
+    
+  )
+}
+
+export default Homepage
